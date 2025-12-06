@@ -1,0 +1,5 @@
+{
+  "name": "Robot Fleet Manager",
+  "description": "A simple dashboard to manage robot registration, status updates, and activity logs.",
+  "requestFramePermissions": []
+}
